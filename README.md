@@ -42,12 +42,10 @@ This project is licensed under the **Creative Commons** — you are free to use,
 ### 👥 Authors
 
 - **Amit Kumar Dey**  
-  Student ID: 2102033  
   Department of Electrical and Electronic Engineering  
   Chittagong University of Engineering and Technology (CUET)  
 
 - **Md. Zuhayr Akhtab**  
-  Student ID: 2102046  
   Department of Electrical and Electronic Engineering  
   Chittagong University of Engineering and Technology (CUET)
 
